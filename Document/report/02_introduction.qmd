@@ -51,14 +51,11 @@ Flathead Sole range from central California to Russia, with a core west distribu
 Flathead Sole do not seem to be major targets in trawl fisheries, with removals not showing any indetifiable trends. Discards can be as much or more as the landed amounts. 
 
 ### Pacific Sanddab (*Citharichthys sordidus*)
+Pacific Sanddab range from Baja California to the Bering Sea and is most abundant central to northern California, but are also common off southern California, Oregon and Washignton [@2013_he_sanddab]. Pacific Sanddab tend to be shallower than the other groundfish being considered, with a core distribution between 35 and 95m and found on sandy to muddy bottoms.
 
+Pacific sanddab are minor commercial and recreational targets, caught in both trawl and non-trawl gear. They also endurenotable levels of dead discards. Removals have fluctated over time, but have been on the decline over the last 15 years.
 
 ### Pacific Cod (*Gadus macrocephalus*)
 Pacific Cod have one of the largest ranges of the fishes being considered in this analysis. It also have a large history of being assessed in Alaska ans elsewhere. While its range is recorded from California to the Yellow Sea, its core population is found north of Washington State. This analysis thus deals with a very small part of both range and overall Pacific Cod population. That said, its removals are some of the largest of all of the fishes in this analysis as well. So while it is not a major west coast fishery target nor does this represent a major portion of the overall species range, Pacific cod are definitely a presence in west coast groundfish fisheries, not often discarded, are in the groundfish FMP, and thus need an updated catch limit estimation.
 
 
-## Management History {#sec-management-history}
-
-<!---
-Briefly describe the management history of the stock and status. Please only touch on historical policies that would have impacted modeling decisions or would be critical knowledge about the species that might affect its population dynamics.
---->
