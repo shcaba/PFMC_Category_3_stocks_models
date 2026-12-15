@@ -136,6 +136,7 @@ ca_comm_recon_data_79 <- CA_Recon_comm_data_78_80 |>
     fleet = "commercial"
   )
 
+#Filters out year 2001 and after, which uses PacFIN
 WA_rf_ct_recon <- read.csv(here::here(
   drive,
   "Catch reconstructions",
@@ -144,7 +145,8 @@ WA_rf_ct_recon <- read.csv(here::here(
 )) |>
   dplyr::filter(
     SPID %in% species_abr,
-    CompositionType != "Existing PacFIN"
+    CompositionType != "Existing PacFIN",
+    Year < 2001
   ) |>
   dplyr::rename_all(tolower) |>
   dplyr::mutate(
