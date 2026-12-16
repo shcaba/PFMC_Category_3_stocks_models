@@ -367,7 +367,9 @@ length_trips_samples_sanddab <- comps$length_trips_samples |>
   )
 
 retained_lengths_by_sex_wide <- get_expanded_length_comps_by_sex(
-  data = bds_clean,
+  data = bds_clean |>
+    dplyr::filter(year > 1980) |>
+    dplyr::mutate(stratification = AGENCY_CODE),
   catch = formatted_catch,
   weight_length = weight_length_estimates |>
     dplyr::filter(species == "Pacific sanddab"),
@@ -586,10 +588,6 @@ bds_clean <- pacfintools::cleanPacFIN(
 # TWL: 3412, FG 2103
 # SEX F: 1919, M: 2761, U: 835
 # all sexes are similar and similar across gears
-
-ggplot2::ggplot(bds_clean, ggplot2::aes(x = lengthcm, fill = SEX_CODE)) +
-  ggplot2::geom_density(alpha = 0.25) +
-  ggplot2::facet_grid("gear")
 
 length_bins <- seq(bins$low, bins$high, bins$bin)
 formatted_catch <- pacfintools::formatCatch(

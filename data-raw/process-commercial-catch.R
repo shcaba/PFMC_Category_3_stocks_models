@@ -343,9 +343,6 @@ commercial_reconstruction_wa <- WA_rf_ct_recon |>
     state = "washington",
     landings_mt = round(sum(species_metric_tons, na.rm = TRUE), 4),
     discard_mt = 0
-  ) |>
-  dplyr::filter(
-    year < 1981
   )
 
 # cols needed: species, source, fleet, year, gear_group, landings_mt, discard_mt
@@ -717,6 +714,7 @@ commercial_catch <- dplyr::left_join(
       discard_rate
     ),
     rate_applied = dplyr::case_when(
+      is.na(discard_rate) ~ average_discard_rate,
       is.na(discard_rate) & species == "stripetail rockfish" ~ 0.45,
       is.na(discard_rate) & species == "pacific sanddab" ~ 0.22,
       is.na(discard_rate) & species == "bank rockfish" ~ 0.01,
