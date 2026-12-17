@@ -714,12 +714,10 @@ commercial_catch <- dplyr::left_join(
       discard_rate
     ),
     rate_applied = dplyr::case_when(
-      is.na(discard_rate) ~ average_discard_rate,
       is.na(discard_rate) & species == "stripetail rockfish" ~ 0.45,
       is.na(discard_rate) & species == "pacific sanddab" ~ 0.22,
       is.na(discard_rate) & species == "bank rockfish" ~ 0.01,
-      is.na(discard_rate) & species == "yellowmouth rockfish" ~
-        average_discard_rate,
+      is.na(discard_rate) ~ average_discard_rate,
       .default = discard_rate
     ),
     discard_mt = round(
